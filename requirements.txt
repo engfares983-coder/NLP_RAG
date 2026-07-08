@@ -1,0 +1,16 @@
+fastapi[standard]==0.139.0
+uvicorn==0.51.0
+pandas
+transformers
+torch
+matplotlib
+streamlit
+google-genai
+sentence-transformers
+scikit-learn
+python-dotenv
+numpy
+torchvision 
+spacy
+pypdf
+chromadb
